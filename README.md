@@ -24,6 +24,10 @@ tech-notes/
 
 ## Notes
 
+### Algorithm
+
+- [시간복잡도와 Big-O 표기법](notes/algorithm/time-complexity-big-o.md)
+
 ### System Design
 
 - [Latency Numbers Every Programmer Should Know](notes/system-design/latency-numbers-every-programmer-should-know.md)
